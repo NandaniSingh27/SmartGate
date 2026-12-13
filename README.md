@@ -1,12 +1,12 @@
-# FlowGate: Distributed API Gateway
+# SmartGate: Distributed API Gateway
 
 A distributed API gateway built with Java and Spring Boot, designed to adjust rate limits based on live backend health.
 
 > **Status:** In progress. Items below are planned until ticked in the roadmap.
 
-## Why FlowGate?
+## Why SmartGate?
 
-Static rate limits do not react when a backend slows down or starts failing. FlowGate aims to lower limits when services are under stress and raise them as they recover.
+Static rate limits do not react when a backend slows down or starts failing. SmartGate aims to lower limits when services are under stress and raise them as they recover.
 
 ## Planned Features
 
@@ -30,7 +30,7 @@ Client
 Load Balancer
   |
   v
-FlowGate nodes (auth -> rate limit -> cache -> circuit breaker -> routing)
+SmartGate nodes (auth -> rate limit -> cache -> circuit breaker -> routing)
   |                     |
   v                     v
 Backend services      Redis (shared state), PostgreSQL (config, analytics)
@@ -49,4 +49,3 @@ The dashboard receives live data from the gateway over WebSockets or SSE.
 | Resilience | Resilience4j |
 | Dashboard | Next.js, TypeScript |
 | Deployment | Docker, Docker Compose |
-
